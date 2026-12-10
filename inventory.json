@@ -1,7 +1,7 @@
 {
   "dealership": "Hoskins Ford Sales Ltd",
-  "generated_at": "2026-11-18T13:50:13",
-  "vehicle_count": 88,
+  "generated_at": "2026-12-09T22:49:11",
+  "vehicle_count": 95,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -309,7 +309,7 @@
       "make": "Ford",
       "model": "Maverick",
       "condition": "used",
-      "price": 45995.0,
+      "price": 36445.0,
       "price_currency": "CAD"
     },
     {
@@ -349,7 +349,27 @@
       "make": "Ford",
       "model": "Rangerin Smithers",
       "condition": "used",
-      "price": 45065.0,
+      "price": 43815.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford Super Duty F-250 SRWin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/used/f57f63964baf.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "used",
+      "price": 58534.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford Super Duty F-350 DRWin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/used/0e2a7f2e6ff5.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "used",
+      "price": 61780.0,
       "price_currency": "CAD"
     },
     {
@@ -359,7 +379,7 @@
       "make": "Ford",
       "model": "Super Duty",
       "condition": "used",
-      "price": 121674.0,
+      "price": 61034.0,
       "price_currency": "CAD"
     },
     {
@@ -774,6 +794,56 @@
       "model": "Ranger",
       "condition": "new",
       "price": 85165.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Bronco Sportin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/used/7248ad3ec76e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "used",
+      "price": 41375.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Explorerin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/used/0cbd190368e4.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorerin Smithers",
+      "condition": "used",
+      "price": 54945.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford F-150in Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/used/9b5a87655e48.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150in Smithers",
+      "condition": "used",
+      "price": 51485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverickin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/used/6ffb12a4dff5.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverickin Smithers",
+      "condition": "used",
+      "price": 42645.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Ford Maverick Hybridin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/used/006b36a0da3d.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "used",
+      "price": 40145.0,
       "price_currency": "CAD"
     },
     {
