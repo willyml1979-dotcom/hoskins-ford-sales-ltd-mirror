@@ -1,7 +1,7 @@
 {
   "dealership": "Hoskins Ford Sales Ltd",
-  "generated_at": "2026-12-09T22:49:11",
-  "vehicle_count": 95,
+  "generated_at": "2026-12-09T23:38:55",
+  "vehicle_count": 99,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -383,14 +383,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Bronco ",
-      "vin": "1FMDE7BHXTLA74149",
+      "name": "2026 Ford Broncoin Smithers",
       "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/e9b18e77df85.html",
       "year": 2026,
       "make": "Ford",
-      "model": "Bronco",
+      "model": "Broncoin Smithers",
       "condition": "new",
-      "price": 66450.0,
+      "price": 49210.0,
       "price_currency": "CAD"
     },
     {
@@ -424,36 +423,43 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Explorer ",
-      "vin": "1FMUK8KH5TGB05153",
+      "name": "2026 Ford Explorerin Smithers",
       "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/02066a7fa408.html",
       "year": 2026,
       "make": "Ford",
-      "model": "Explorer",
+      "model": "Explorerin Smithers",
       "condition": "new",
-      "price": 66245.0,
+      "price": 49995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 ",
-      "vin": "1FTFW3L83TKD65745",
+      "name": "2026 Ford F-150in Smithers",
       "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/a2c02471dfbc.html",
       "year": 2026,
       "make": "Ford",
-      "model": "F-150",
+      "model": "F-150in Smithers",
       "condition": "new",
-      "price": 82110.0,
+      "price": 47485.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick ",
-      "vin": "3FTTW8SA2TRB59770",
+      "name": "2026 Ford Maverickin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/78e24d91784b.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Maverickin Smithers",
+      "condition": "new",
+      "price": 42745.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford Maverick Hybridin Smithers",
       "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/a0f6c187a279.html",
       "year": 2026,
       "make": "Ford",
       "model": "Maverick",
       "condition": "new",
-      "price": 51595.0,
+      "price": 36445.0,
       "price_currency": "CAD"
     },
     {
@@ -583,7 +589,7 @@
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "new",
-      "price": 48845.0,
+      "price": 48095.0,
       "price_currency": "CAD"
     },
     {
@@ -727,6 +733,16 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Ford F-150 Lariatin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/84160e39da87.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 96120.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Ford F-350 4x4 Crew Cab Pickupin Smithers",
       "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/bc1f7a02acac.html",
       "year": 2026,
@@ -734,16 +750,6 @@
       "model": "F-350",
       "condition": "new",
       "price": 121674.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford F-350 4x4 Crew Cab Pickupin Smithers",
-      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/6ec35de080d2.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-350",
-      "condition": "new",
-      "price": 103219.0,
       "price_currency": "CAD"
     },
     {
@@ -907,6 +913,26 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Ford Explorer St-Line 4wdin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/cc79a04df7f8.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "new",
+      "price": 60645.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford F-150 XLTin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/954cdb11141a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 85710.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Ford Super Duty F-350® xltin Smithers",
       "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/576f02271029.html",
       "year": 2027,
@@ -924,6 +950,16 @@
       "model": "Super Duty",
       "condition": "new",
       "price": 107235.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Super Duty F-350® xltin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/1523f805d48a.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "new",
+      "price": 91874.0,
       "price_currency": "CAD"
     }
   ]
