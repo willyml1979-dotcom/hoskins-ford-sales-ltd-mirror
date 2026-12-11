@@ -1,6 +1,6 @@
 {
   "dealership": "Hoskins Ford Sales Ltd",
-  "generated_at": "2026-12-10T22:58:54",
+  "generated_at": "2026-12-10T23:21:14",
   "vehicle_count": 99,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -499,7 +499,7 @@
       "make": "Ford",
       "model": "Rangerin Smithers",
       "condition": "new",
-      "price": 45065.0,
+      "price": 43815.0,
       "price_currency": "CAD"
     },
     {
@@ -509,7 +509,7 @@
       "make": "Ford",
       "model": "Super Duty",
       "condition": "new",
-      "price": 64034.0,
+      "price": 58534.0,
       "price_currency": "CAD"
     },
     {
@@ -519,7 +519,7 @@
       "make": "Ford",
       "model": "Super Duty",
       "condition": "new",
-      "price": 67280.0,
+      "price": 61780.0,
       "price_currency": "CAD"
     },
     {
@@ -529,17 +529,7 @@
       "make": "Ford",
       "model": "Super Duty",
       "condition": "new",
-      "price": 121674.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Super Duty F-450 DRWin Smithers",
-      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/d170d6f424c4.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Super Duty",
-      "condition": "new",
-      "price": 71210.0,
+      "price": 61034.0,
       "price_currency": "CAD"
     },
     {
@@ -693,33 +683,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Ford F-150 Lariatin Smithers",
-      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/ee33577527b5.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 98120.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford F-150 4x4 Supercrew-157in Smithers",
-      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/e53fb2fbc3ae.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new",
-      "price": 84660.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Ford F-150 4x4 Supercrew-157in Smithers",
       "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/d3090253594c.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 85360.0,
+      "price": 83360.0,
       "price_currency": "CAD"
     },
     {
@@ -873,6 +843,16 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Ford Bronco Sportin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/7248ad3ec76e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "new",
+      "price": 41375.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Ford Super Duty F-250 SRWin Smithers",
       "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/f34b2f1e0ae9.html",
       "year": 2027,
@@ -953,6 +933,16 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Ford Super Duty F-350® Lariatin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/3c0c7d349fe1.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "new",
+      "price": 99379.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Ford Super Duty F-350® xltin Smithers",
       "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/1523f805d48a.html",
       "year": 2027,
@@ -960,6 +950,16 @@
       "model": "Super Duty",
       "condition": "new",
       "price": 91874.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford Transit Cargo Van Hr Pass Xlin Smithers",
+      "url": "https://willyml1979-dotcom.github.io/hoskins-ford-sales-ltd-mirror/new/6de58562bfed.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Transit Cargo",
+      "condition": "new",
+      "price": 93515.0,
       "price_currency": "CAD"
     }
   ]
